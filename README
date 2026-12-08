@@ -1,5 +1,3 @@
-![neleus](https://avatars.githubusercontent.com/u/111973092?s=400&u=06b5d80e8bb93e3ee2f2bce2494e3e3e2644681d&v=4)
-
 # NELEUS - The Orographic Geocoder
 
 In the Greek myth Neleus is the twin brother of Pelias, in this case it's a fork of the famous open source [geocoder Pelias](https://github.com/pelias).
